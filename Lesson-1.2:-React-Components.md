@@ -1,4 +1,4 @@
-This assignment will teach you the following:
+This lesson will teach you the following:
 
 - React DOM
 - Component Definition
