@@ -12,7 +12,7 @@ Each lesson is an individual assignment, but you will work out of the same repos
 
 | Week | Start Date | Due Date | Lesson |
 |:----:|:----------:|:--------:|:------ |
-| 1    | 08-11-21   | 08-17-21 | <strong>Lesson 1.1:</strong> Introduction to React |
+| 1    | 08-11-21   | 08-17-21 | <a href="../wiki/Lesson-1.1:-Introduction-to-React"><strong>Lesson 1.1:</strong> Introduction to React</a> |
 | 2    | 08-18-21   | 08-24-21 | <strong>Lesson 1.2:</strong> React Components |
 | 3    | 08-25-21   | 08-31-21 | <strong>Lesson 1.3:</strong> React Props and State |
 | 4    | 09-01-21   | 09-07-21 | Review Week |
