@@ -30,3 +30,4 @@ Great, now we have a reusable component! But what if we wanted to reuse this "In
 - [ ] Open `/src/AddTodoForm.js`
 - [ ] Pass a `label` prop to the `InputWithLabel` component with value `"Title"`
 
+![To-Do Application with Reusable Component](https://github.com/Code-the-Dream-School/ctd-react-egret/wiki/assets/lesson-1-6/reusable-component.png)
