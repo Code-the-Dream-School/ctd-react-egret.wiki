@@ -41,12 +41,13 @@ Each lesson is an individual assignment, but you will work out of the same repos
 |:----:|:----------:|:--------:|:------ |
 | 13   | 11-03-21   | 11-09-21 | <strong>Lesson 4.1:</strong> Testing and Project Structure |
 
-### Section 6: Deployment
+### Section 5: React Real World
 
 | Week | Start Date | Due Date | Lesson |
 |:----:|:----------:|:--------:|:------ |
 | 14   | 11-10-21   | 11-16-21 | <strong>Lesson 5.1:</strong> Sorting and Pagination |
-### Section 5: React Real World
+
+### Section 6: Deployment
 
 | Week | Start Date | Due Date | Lesson |
 |:----:|:----------:|:--------:|:------ |
