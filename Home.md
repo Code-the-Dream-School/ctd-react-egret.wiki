@@ -19,7 +19,7 @@ Each lesson is an individual assignment, but you will work out of the same repos
 | 5    | 09-08-21   | 09-14-21 | <a href="../wiki/Lesson-1.4:-Advanced-React-Props-and-State">Lesson 1.4: Advanced React Props and State</a> |
 | 6    | 09-15-21   | 09-21-21 | <a href="../wiki/Lesson-1.5:-React-Hooks">Lesson 1.5: React Hooks</a> |
 | 7    | 09-22-21   | 09-28-21 | <a href="../wiki/Lesson-1.6">Lesson 1.6: Reusable Components</a> |
-| 8    | 09-29-21   | 10-05-21 | Lesson 1.7: Advanced React State and Conditional Rendering |
+| 8    | 09-29-21   | 10-05-21 | <a href="../wiki/Lesson-1.7">Lesson 1.7: Advanced React State and Conditional Rendering</a> |
 | 9    | 10-06-21   | 10-12-21 | Lesson 1.8: Working with Asynchronous Data |
 | 10   | 10-13-21   | 10-19-21 | Lesson 1.9: React Router |
 
