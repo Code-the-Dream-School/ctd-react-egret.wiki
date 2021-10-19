@@ -45,7 +45,17 @@ This lesson will teach you the following:
 
 ### Fetch Data from Airtable
 
-Coming soon...
+- [ ] Open `src/App.js`
+- [ ] Inside the first `useEffect` hook, replace the placeholder `Promise` with the following...
+- [ ] Using the Fetch API, create a "GET" request and pass the necessary arguments:
+    1. url: the url of your request (in this case, "https://api.airtable.com/v0/{BASE_ID}/Default" where `{BASE_ID}` is replaced with the corresponding environment variable)
+    2. options: the object of additional request options
+- [ ] In the `fetch` options object, add the property `headers` as an object with the following property:
+    1. Authorization: the token to authorize the request (in this case "Bearer {API_KEY}" where `{API_KEY}` is replaced with the corresponding environment variable)
+- [ ] Chain a `then` method to your fetch call and pass it a function that returns the response JSON data
+- [ ] Update the `TODO_LIST_FETCH_SUCCESS` action payload to reference the new result format (hint: `result.records`)
+- [ ] Open `src/TodoListItem.js`
+- [ ] Update the todo item title to reference the new object format (hint: `todo.fields.Title`)
 
 ### Write Data to Airtable
 
