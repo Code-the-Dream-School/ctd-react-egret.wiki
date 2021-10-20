@@ -21,7 +21,7 @@ Read documentation: https://reactrouter.com/web/guides/quick-start
 ### Setup Router
 
 - [ ] Open `src/App.js`
-- [ ] Import `BrowserRouter` and `Switch` from `react-router-dom`
+- [ ] Import `BrowserRouter`, `Switch`, and `Route` from `react-router-dom`
 - [ ] Wrap existing JSX within new `BrowserRouter` component
 - [ ] Inside `BrowserRouter`, wrap existing JSX within new `Switch` component
 - [ ] Inside `Switch`, wrap existing JSX within new `Route` component with prop `path` equal to the root path (`"/"`) and prop `exact`
