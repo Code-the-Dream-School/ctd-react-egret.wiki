@@ -1,6 +1,3 @@
-```
-🏗️ Work in Progress...
-```
 This lesson will teach you:
 - Converting stateful class components to function components using hooks
 
