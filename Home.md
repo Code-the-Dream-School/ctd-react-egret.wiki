@@ -34,23 +34,23 @@ Each lesson is an individual assignment, but you will work out of the same repos
 | Week | Start Date | Due Date | Lesson |
 |:----:|:----------:|:--------:|:------ |
 | 12   | 10-27-21   | 11-02-21 | Lesson 3.1: CSS and Bootstrap |
+| 13   | 11-10-21   | 11-16-21 | Review Week |
 
 ### Section 4: React Maintenance
 
 | Week | Start Date | Due Date | Lesson |
 |:----:|:----------:|:--------:|:------ |
-| 13   | 11-03-21   | 11-09-21 | Lesson 4.1: Testing and Project Structure |
+| 13   | 11-17-21   | 11-23-21 | Lesson 4.1: Testing and Project Structure |
 
 ### Section 5: React Real World
 
 | Week | Start Date | Due Date | Lesson |
 |:----:|:----------:|:--------:|:------ |
-| 14   | 11-10-21   | 11-16-21 | Lesson 5.1: Sorting and Pagination |
+| -    | 11-24-21   | 11-30-21 | Holiday Break |
+| 14   | 12-01-21   | 12-07-21 | Lesson 5.1: Sorting and Build/Deployment |
 
-### Section 6: Deployment
+### Final Project
 
 | Week | Start Date | Due Date | Lesson |
 |:----:|:----------:|:--------:|:------ |
-| 15   | 11-17-21   | 11-23-21 | Lesson 6.1: Build and Deployment |
-| -    | 11-24-21   | 11-30-21 | Holiday Break |
-| 16   | 12-01-21   | 12-07-21 | Final Submission |
+| 16   | 12-08-21   | 12-14-21 | Final Submission |
