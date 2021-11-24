@@ -16,6 +16,8 @@ This lesson will teach you the following:
     - [ ] `TodoList.js`
     - [ ] `TodoListItem.js`
     - [ ] Any CSS modules associated with the components above
+- [ ] Open `src/App.js`
+- [ ] Update the import path for `TodoContainer.js`
 
 ### Install Prop Types Library
 
@@ -30,6 +32,7 @@ yarn add prop-types
 Documentation: https://reactjs.org/docs/typechecking-with-proptypes.html
 
 - [ ] Open `AddTodoForm.js`
+- [ ] Import `PropTypes` from the "prop-types" package
 - [ ] Below the `AddTodoForm` function, define the `propTypes` property of that function as a new object
     - [ ] Inside the object, define a property with key `onAddTodo` (prop name) and value `PropTypes.func` (function data type)
 - [ ] Run your application and view in browser
