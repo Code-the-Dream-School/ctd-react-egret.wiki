@@ -36,7 +36,7 @@ Repository includes `src/` directory with the following structure:
 - [ ] Functional React component named `App`
 - [ ] Return statement that renders the following JSX:
     - [ ] Router from "react-router-dom"
-    - [ ] Switch component with *two or more* Routes that are navigable
+    - [ ] Switch component with **two or more** Routes that are navigable
         - [ ] One route for "home" or "landing" page
         - [ ] One or more routes which render a TodoList component
     - [ ] (Bonus) Navigation menu
@@ -118,7 +118,7 @@ Repository includes `src/` directory with the following structure:
 
 `TodoListItem.js` contains the following:
 
-- [ ] Functional React component named `TodoListItem` with three props: `todo` and `onRemoveTodo`
+- [ ] Functional React component named `TodoListItem` with two props: `todo` and `onRemoveTodo`
 - [ ] Correct `propTypes` for the prop(s) listed
 - [ ] Return statement that renders the following JSX:
     - [ ] List-item element
@@ -129,7 +129,7 @@ Repository includes `src/` directory with the following structure:
 
 > Use of third-party CSS libraries is discouraged for this project, we want to see your understanding of basic CSS concepts like rulesets, properties, and media queries
 
-- [ ] Project includes *at least one* CSS module (though, it is encouraged that you have a different module for each React component)
+- [ ] Project includes **at least one** CSS module (though, it is encouraged that you have a different module for each React component)
 - [ ] Application follows the style requirements outlines below:
     - [ ] Change the background color of the page body
     - [ ] Change the default text color
